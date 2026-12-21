@@ -1,2 +1,1 @@
-# JavaScript-Practical
-sum of two variables
+# JavaScript-Practical Assignment
